@@ -1,0 +1,13 @@
+{
+  "sellers": [
+    {
+      "id": "UltimateEngine",
+      "enabled": true,
+      "photo": "https://keypanel.tech/xpr.webp",
+      "name": "Ultimate Engine Store",
+      "country": "Master Global 🌏",
+      "telegram": "UltimateEngine",
+      "website": "https://UltimateEngine.Ru"
+    }
+  ]
+}
